@@ -17,17 +17,18 @@ http://numismatics.org/ocre/id/ric.1(2).cl.75?lang=en
 ---
 Flavians
 
-The Flavians, Vespasian, Titus, and Domitian, minted more coins with women than Julio Claudians between 69CE and 96CE. However, the number of issues with women still varies from emperor to emperor. Most of the coins depicting the portraits of someone other than the emperor include living family members, such as Julia Titi, the Titus' daughter. There were also many commemorative issues of important Julio-Claudians men and women. These examples show a commemorative coin of Livia personified as Justice. The other coins show
+The Flavians, Vespasian, Titus, and Domitian, minted more coins with women than Julio Claudians between 69CE and 96CE. However, the number of issues with women still varies from emperor to emperor. Most of the coins depicting the portraits of someone other than the emperor include living family members, such as Julia Titi, the Titus' daughter. There were also many commemorative issues of important Julio-Claudians men and women. 
+    Thes first of these examples show a commemorative coin of Livia personified as Justice. The other coins show Julia Titi. The first is here image on the reverse of an aureus of Domitian. The other two have a reverse of Vesta, the goddess of the hearth, and the other depicts a peacock.
 
 Livia as Justitia
 http://numismatics.org/ocre/id/ric.2_1(2).tit.424?lang=en
 
 Julia Titi
-http://numismatics.org/ocre/id/ric.2_1(2).tit.397?lang=en
-
-
 example of ob/rev w/ portrait of the emperor and his relation - domitian and Julia Titi
 http://numismatics.org/ocre/id/ric.2_1(2).dom.147
+
+http://numismatics.org/ocre/id/ric.2_1(2).tit.397?lang=en
+
 
 ob w/ woman's portrait. Flavian. just pretty - Julia titi
 http://numismatics.org/ocre/id/ric.2_1(2).dom.683
@@ -37,6 +38,7 @@ http://numismatics.org/ocre/id/ric.2_1(2).dom.683
 
 Flavians
 
+The 
 
 
 
