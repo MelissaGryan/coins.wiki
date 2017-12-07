@@ -6,9 +6,9 @@ The history of women on Roman Imperial coins is sporadic, varying dynasty to dyn
 
 The Julio Claudians (27BCE to 68CE)
 
-The Julio-Claudian dynasty ranges from 27BCE to 68CE, beginning with Augustus and ending with Nero. In this era, the number of coins with female family members of the obverse is often negligible, and there seems to be no consistent pattern of quantity. However, the women shown are mostly mothers and sometimes wives. Although the women do not seem to receive their own coins, their presence on reverses and the appearance of male members of the imperial household show that the Julio-Claudians project the values of family and consider matters of succession in their design of coinage.
+The Julio-Claudian dynasty ranges from 27BCE to 68CE, beginning with Augustus and ending with Nero. There are very few women featured on the obverse of coins in this era, and, when they are featured, the women shown are mostly mothers and sometimes wives. However, while women do not seem to receive their own coins, they are sometimes depicted on the reverses of coins with male members of the imperial household, demonstrating their values of family and their concern with the matters of succession.
 
- The first coin with a woman on the obverse is a coin of Caligula's mother, Agrippina the Elder. The reverse is small covered carriage drawn by two horses. The second is a coin of Agrippina the Elder, the daughter of Agrippina the Elder and wife of Claudius. The reverse is her son and the future emperor, Nero. 
+The first coin with a woman on the obverse is a coin of Caligula's mother, Agrippina the Elder. The reverse type is a small covered carriage drawn by two horses. The second is a coin of Agrippina the Elder, the daughter of Agrippina the Elder and wife of Claudius with a reverse depicting her son and the future emperor, Nero. 
 
 http://numismatics.org/ocre/id/ric.1(2).gai.55?lang=en
 
