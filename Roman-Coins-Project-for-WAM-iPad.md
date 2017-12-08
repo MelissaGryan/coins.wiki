@@ -127,3 +127,16 @@ Obverse Legends
 Coins featuring both male and female obverse portraits follow the same formulaic template of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, often FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
 
 
+Reverse Types with Major Gods and Goddesses
+
+One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Juno or Jupiter. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. While there are a few exceptions to the rule when looking at issues with a masculine obverse portrait, most commonly the depiction of Venus on reverse types of masculine issues, the pattern is very consistent throughout Severan coinage and therefore reveals one of the only significant diversions in the representation of men and women on Severan imperial coinage.
+
+---
+
+Reverse Types with Deified Personifications of Virtues  
+ 
+One of the two most common categories for reverse types during this time period is images of deified personifications of virtues such as Concordia (harmony) or Hilaritas (cheerfullness). In this category, while there appears to be some gender based differences in iconography with allusions to military triumph common on male coinage, such as Victoria (Victory), and themes of seemingly feminine values such as Pudicitias (chastity) featured on female coinage, there is a lot of overlap in the deities depicted on masculine and feminine coins such as the ever popular Aequitas (justice/equality) and Felicitas (happiness). Overall, there appear to be few deities that are solely featured on masculine or feminine issues in accordance with the gender of the obverse portrait.
+
+
+Additionally, unlike the other category of reverse type, the gender of the deified virtues depicted on the reverse does not appear to be governed by the gender of the obverse portrait. While most deified personifications of virtues tend to be feminine both masculine and feminine deities of this sort are featured on both masculine and feminine issues of coinage. For example, just as Pietas is commonly featured on both masculine and feminine issues, Bonus Eventus, a masculine personification of good outcomes, is featured on both issues of Julia Domna’s coinage and that of Septimius Severus.
+
