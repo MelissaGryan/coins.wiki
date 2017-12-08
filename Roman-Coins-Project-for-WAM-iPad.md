@@ -59,14 +59,14 @@ Type: Faustina, draped, seated left on low seat, holding globe surmounted by pho
 ---
 Severan Dynasty (193CE to 235CE)
 
-The minting of issues depicting women on the obverse remained inconsistent in the Severan Dynasty, again varying from emperor to emperor. For instance, the first emperor, Septimius Severus, minted as many as 285 issues with women while two later emperors, Geta and Macrinus, minted none at all, though perhaps that was due to the brief period for which they reigned. The most commonly represented women on imperial coinage in the Severan dynasty are Julia Domna, Julia Maesa, and Julia Mamaea, and to a lesser degree Julia Soaemias. Nevertheless, however, Plautilla, Julia Paula, Aquilia Severa, Annia Faustina, and Sallustia Orbiana are also represented on obverse portraits on imperial coinage during this period. Most of the women depicted on coinage were the wives of the emperors, but others were also mothers, grandmothers, and even further distant relatives of the emperor. 
+The minting of issues depicting women on the obverse remained inconsistent in the Severan Dynasty, again varying from emperor to emperor. For instance, the first emperor of the dynasty, Septimius Severus, minted as many as 285 issues with women while his son, Geta, minted none at all, though perhaps that was due to the brief period of his reign. The most commonly represented women on imperial coinage in the Severan dynasty are Julia Domna, Julia Maesa, and Julia Mamaea, and to a lesser degree Julia Soaemias. Nevertheless, however, Plautilla, Julia Paula, Aquilia Severa, Annia Faustina, and Sallustia Orbiana are also represented on obverse portraits on imperial coinage during this period. Most of the women depicted on coinage were the wives of the emperors, but others were also mothers, grandmothers, and even further distant relatives of the emperor. 
 
-Touch each of the coins or group of coins below to learn more about the Severan women and their coins!
+Touch each of the coins or group of coins below to learn more about the Severan women and their unique coinage!
 
 ---
 Julia Domna
 
-Julia Domna is not only the most depicted woman on Severan imperial coinage, featured on 352 issues minted by 3 separate emperors during the Severan Dynasty, but she is also the second most commonly depicted woman on all of Roman imperial coinage. Both the wife of Emperor Septimius Severus and the mother of Emperors Caracalla and Geta, Domna was featured on both her husband’s and her son Caracalla’s coinage in addition to the coinage of Emperor Severus Alexander, a more distant relative. The prominence of Domna’s presence on coinage may be due to her strong political influence in the Severan dynasty that she exercised throughout her husband and son’s reigns.
+Julia Domna is not only the most depicted woman on Severan imperial coinage, featured on no less than 352 issues minted by 3 separate emperors during the Severan Dynasty, but she is also the second most commonly depicted woman on all of Roman imperial coinage. Both the wife of Emperor Septimius Severus and the mother of Emperors Caracalla and Geta, Domna was featured on both her husband’s and her son Caracalla’s coinage in addition to the coinage of Emperor Severus Alexander, a more distant relative. The prominence of Domna’s presence on coinage may be due to her strong political influence in the Severan dynasty that she exercised throughout her husband and son’s reigns.
 
 Due to the fact that she was featured on multiple emperors’ coinage, the images and iconography associated with her change according to the emperor issuing her coinage. However, she is mainly depicted with images of goddesses Juno, Vesta, and Venus.
 
@@ -75,7 +75,7 @@ http://numismatics.org/ocre/id/ric.4.crl.390 or http://vps343.pairvps.com:8080/e
 ---
 Plautilla
 
-While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issued by her father-in-law, reigning emperor Septimius Severus, in addition to her husband. Her coinage mainly features images of Concordia (harmony) on the reverse, as seen on this example, which was a common way for emperors to express the harmony and strength of their marriage to their spouse. 
+While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issued by her father-in-law, reigning emperor Septimius Severus, in combination with her husband. Her coinage mainly features images of Concordia (harmony) on the reverse, as seen on this example, which was a common way for emperors to express the harmony and strength of their marriage to their spouse. 
 
 
 http://numismatics.org/ocre/id/ric.4.crl.359_denarius or http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=55368adf-3fa9-4147-bed3-ce0783a94289 
@@ -90,7 +90,7 @@ http://numismatics.org/ocre/id/ric.4.el.236
 ---
 Julia Maesa
 
-Julia Maesa was the sister to Julia Domna and, while she never reigned as empress, also wielded great political influence, successfully placing her two grandsons Elagabalus and Severus Alexander in the role of emperor and essentially rescuing the Severan dynasty from usurper Macrinus. Accordingly, Maesa appears on 48 issues of Emperor Elagabalus’ coinage and 7 issues of Emperor Severus Alexander’s coinage, and is predominantly associated with sexual virtues depicted on the reverse such as Pudicitia (chastity) or, in this example, Fecunditas (fertility).
+Julia Maesa was the sister to Julia Domna and, while she never reigned as empress, she also wielded great political influence, successfully placing her two grandsons Elagabalus and Severus Alexander in the role of emperor and ostensibly rescued the Severan dynasty from usurper Macrinus. Accordingly, Maesa appears on 48 issues of Emperor Elagabalus’ coinage and 7 issues of Emperor Severus Alexander’s coinage on which she is predominantly associated with sexual virtues depicted on the reverse such as Pudicitia (chastity) or, in this example, Fecunditas (fertility).
 
 http://numismatics.org/ocre/id/ric.4.el.249 
 
@@ -104,14 +104,14 @@ http://numismatics.org/ocre/id/ric.4.el.211 (Julia Paula), http://numismatics.or
 ---
 Julia Mamaea
 
-Julia Mamaea was the mother of the final emperor of the Severan dynasty, Severus Alexander, and appeared on 97 issues of his coinage. The reverse types of Julia Mamaea’s coinage are most commonly images of Juno, often with the reverse legend “IVNO CONSERVATRIX”, such as demnstrated in the below example, which parallels her son’s predominant iconography of “IVPITER CONSERVATOR”.
+Julia Mamaea was the mother of the final emperor of the Severan dynasty, Severus Alexander, and appeared on 97 issues of his coinage. The reverse types of Julia Mamaea’s coinage are most commonly images of Juno, often with the reverse legend “IVNO CONSERVATRIX”, as demonstrated in the below example, which parallels her son’s predominant iconography of “IVPITER CONSERVATOR”.
 
 http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=f6d9e92b-3c54-471c-a18c-b023fff4bd8e 
 
 ---
 Sallustina Orbiana 
 
-Sallustina Orbiana was the wife of the final emperor of the Severan Dynasty, Severus Alexander, appearing on 13 issues of his coinage. Similar to the coins of Elagabalus’ wives, the thematic iconography of Concordia (harmony) dominates the reverse types of Orbiana’s coinage, as seen in this example, trying to spread this image of romantic connection and harmony between the emperor and his wives despite the brief nature of their marriage. 
+Sallustina Orbiana was the wife of the final emperor of the Severan Dynasty, Severus Alexander, appearing on 13 issues of his coinage. Similar to the coins of Elagabalus’ wives, the thematic iconography of Concordia (harmony) dominates the reverse types of Orbiana’s coinage, as seen in this example, trying to spread this image of romantic connection and harmony between the emperor and his wife despite the brief nature of their marriage. 
 
 http://numismatics.org/ocre/id/ric.4.sa.319 
 
@@ -121,7 +121,7 @@ Representation of Women on Severan Imperial Coinage
 Overall, despite the consistent subjugation of women throughout Roman society, women are generally portrayed very similarly to their male counterparts on Severan imperial coinage. The only significant difference in representation corresponding to gender appears to be within a subset of reverse types in which the reverse of the coin depicts an “established” deity that is prominent in mythology, such as Juno or Bacchus, in which the gender of the deity displayed on the reverse type appears to be dependent upon the gender of the obverse portrait. 
 
 
-Touch below to learn more about a particular aspect of similarity or difference between representation of men and women on imperial coinage of the Severan Dynasty 
+Swipe to learn more about a particular aspect of similarity or difference between representation of men and women on imperial coinage in the Severan Dynasty.
 
 ---
 Denomination Values 
@@ -133,7 +133,7 @@ Coins featuring female obverse portraits have a nearly identical distribution of
 ---
 Obverse Types 
 
-Men and women are depicted virtually the same way on the obverse type, with both male and female issues almost universally displaying a portrait of the bust of the respective man or woman. What’s even more is that the proportion of portraits facing right and left and even the proportion of draped portraits (portraits with visible clothing or “drapery”) are very similar between male and female obverse portraits. For instance, these examples display portraits of Julia Mamaea and her son, Severus Alexander, who are both oriented right and draped, which was most common for this time period.
+Men and women are depicted virtually the same way on the obverse type, with both male and female issues almost universally displaying a portrait of the bust of the respective man or woman. What’s even more is that the proportion of portraits facing right and left and even the proportion of draped portraits (portraits with visible clothing or “drapery”) are very similar between male and female obverse portraits. For instance, these examples display portraits of Julia Mamaea and her son, Severus Alexander, who are both oriented right and draped, which is most common for this time period.
 
 http://numismatics.org/ocre/id/ric.4.sa.343 (Julia Mamaea)
 http://numismatics.org/ocre/id/ric.4.sa.3 (Severus Alexander) 
@@ -142,7 +142,7 @@ http://numismatics.org/ocre/id/ric.4.sa.3 (Severus Alexander)
 ---
 Obverse Legends 
 
-Coins featuring both male and female obverse portraits follow the same formulaic template consisting of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, commonly FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
+Coins featuring both male and female obverse portraits follow the same formulaic template for the their obverse legends consisting of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, commonly FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
 
 http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=06afe7c7-295e-4f3d-8d98-46447183f509 (Julia Domna)
 http://numismatics.org/ocre/id/ric.4.ss.182 (Septimius Severus) 
@@ -151,9 +151,9 @@ http://numismatics.org/ocre/id/ric.4.ss.182 (Septimius Severus)
 
 Reverse Types with Major Gods and Goddesses
 
-One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Juno or Jupiter. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
+One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
 
-This is demonstrated in the example below where the coins of Julia Mamaea and her son, Severus Alexander, are both promoting a theme of conservator or conservatrix, meaning keeper or protector, but Julia Mamaea is portrayed with the reverse type of Juno Conservatrix while her son with Jupiter Conservatori. 
+This is demonstrated in the example below where the coins of Julia Mamaea and her son, Severus Alexander, are both promoting a theme of conservatrix or conservator, meaning keeper or protector, but Julia Mamaea is portrayed with the reverse type of Juno Conservatrix while her son with Jupiter Conservatori. 
 
 http://numismatics.org/ocre/id/ric.4.sa.343 / http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=f6d9e92b-3c54-471c-a18c-b023fff4bd8e  (Julia Mamaea)
 http://numismatics.org/ocre/id/ric.4.sa.141c (Severus Alexander)
@@ -186,3 +186,4 @@ http://numismatics.org/ocre/id/ric.4.sa.293 (Severus Alexander, pietas)
 
 http://numismatics.org/ocre/id/ric.4.ss.608 (Julia Domna, Bonus Eventus)
 http://numismatics.org/ocre/id/ric.4.ss.347 (Septimius Severus, Bonus Eventus)
+
