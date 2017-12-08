@@ -152,11 +152,14 @@ Reverse Types with Major Gods and Goddesses
 
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
 
+Reverse Types with Major Gods and Goddesses (part 2)
+
 This is demonstrated in the example below where the coins of Julia Mamaea and her son, Severus Alexander, are both promoting a theme of conservatrix or conservator, meaning keeper or protector, but Julia Mamaea is portrayed with the reverse type of Juno Conservatrix while her son with Jupiter Conservatori. 
 
 http://numismatics.org/ocre/id/ric.4.sa.343 / http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=f6d9e92b-3c54-471c-a18c-b023fff4bd8e  (Julia Mamaea)
 http://numismatics.org/ocre/id/ric.4.sa.141c (Severus Alexander)
 
+Reverse Types with Major Gods and Goddesses (part 3)
 
 While there are some exceptions to the rule when looking at issues with a masculine obverse portrait, most often the depiction of Venus on reverse types of masculine issues, the pattern is very consistent throughout Severan coinage and therefore demonstrates one of the only significant differences in the representation of men and women on Severan imperial coinage. 
 
@@ -169,6 +172,7 @@ One of the two most common categories for reverse types during this time period 
 http://numismatics.org/ocre/id/ric.4.crl.47A (Caracalla)
 http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna) 
 
+Reverse Types with Deified Personifications of Virtues (Part 2)
 
 However, there is a lot of overlap in the deified virtues depicted on masculine and feminine coins such as Aequitas (justice/equality) and Felicitas (happiness), which are both within the five most common reverse types for both Severan coins with male obverse portraits and those with female obverse portraits and which are each shown in the examples below on both the coinage of Septimius Severus and his wife Julia Domna. Overall, there appear to be few deities that are solely featured on masculine or feminine issues in accordance with the gender of the obverse portrait.
 
@@ -177,6 +181,8 @@ http://numismatics.org/ocre/id/ric.4.ss.607A (Julia Domna, Aequitas)
 
 http://numismatics.org/ocre/id/ric.4.ss.261 (Septimius Severus, Felicitas)
 http://numismatics.org/ocre/id/ric.4.ss.551 (Julia Domna, Felicitas)
+
+Reverse Types with Deified Personifications of Virtues (Part 3)
 
 Also, unlike the other category of reverse type, the gender of the deified virtues depicted on the reverse does not appear to be governed by the gender of the obverse portrait. While most deified personifications of virtues tend to be feminine, both masculine and feminine deities of this sort are featured on both masculine and feminine issues of coinage. For example, just as Pietas is commonly featured on both masculine and feminine issues, such as on denarii of Julia Mamaea and Severus Alexander seen below, Bonus Eventus, a masculine personification of good outcomes, is featured on both issues of Julia Domna’s coinage and that of Septimius Severus, as also seen below.
 
