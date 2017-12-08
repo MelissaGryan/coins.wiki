@@ -57,7 +57,25 @@ revLegend: MATRI CASTRORVM
 Type: Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
 
 --- 
+Severan Dynasty (193CE to 235CE)
 
+The minting of issues depicting women on the obverse remained inconsistent in the Severan Dynasty, again varying from emperor to emperor. For instance, the first emperor, Septimius Severus, minted as many as 285 issues with women while two later emperors, Geta and Macrinus, minted none at all, though perhaps that was due to the brief period for which they reigned. The most commonly represented women on imperial coinage in the Severan dynasty are Julia Domna, Julia Maesa, and Julia Mamaea, and to a lesser degree Julia Soaemias. Nevertheless, however, Plautilla, Julia Paula, Aquilia Severa, Annia Faustina, and Sallustia Orbiana are also represented on obverse portraits on imperial coinage during this period. Most of the women depicted on coinage were the wives of the emperors, but others were also mothers and even grandmothers of the emperor. 
+
+Touch each of the coins or group of coins below to learn more about the Severan women and their coins!
+
+---
+Julia Domna
+
+Julia Domna is not only the most depicted woman on Severan imperial coinage, featured on 352 issues minted by 3 separate emperors during the Severan Dynasty, but she is also the second most commonly depicted woman on all of Roman Imperial Coinage. Both the wife of Emperor Septimius Severus and the mother of Emperors Caracalla and Geta, Domna was featured on both her husband’s and her son Caracalla’s coinage in addition to the coinage of Emperor Severus Alexander, a more distant relative. The prominence of Domna’s presence on coinage may be due to her strong political influence in the Severan dynasty that she exercised throughout her husband and son’s rule.
+
+Due to the fact that she was featured on multiple emperor’s coinage, the images and iconography associated with her change according to the emperor issuing her coinage. However, she is mainly depicted with images of goddesses Juno, Vesta, and Venus. 
+
+---
+Plautilla
+
+While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issued by her father law, reigning emperor Septimius Severus, in addition to her husband. Her coinage mainly features images of Concordia on the reverse, as demonstrated by Worcester Art Museum coin 2001.213, which was a common way for emperors to express the harmony and strength of their marriage to their spouse. 
+
+---
 
 
 
