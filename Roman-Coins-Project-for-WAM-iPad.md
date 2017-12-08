@@ -70,7 +70,7 @@ Julia Domna is not only the most depicted woman on Severan imperial coinage, fea
 
 Due to the fact that she was featured on multiple emperors’ coinage, the images and iconography associated with her change according to the emperor issuing her coinage. However, she is mainly depicted with images of goddesses Juno, Vesta, and Venus.
 
-http://numismatics.org/ocre/id/ric.4.crl.390 or http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=838d9400-0a66-4c51-aeab-794cf8c5bae8 
+http://numismatics.org/ocre/id/ric.4.crl.390 or WAM.2001.261
 
 ---
 Plautilla
@@ -78,7 +78,7 @@ Plautilla
 While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issued by her father-in-law, reigning emperor Septimius Severus, in combination with her husband. Her coinage mainly features images of Concordia (harmony) on the reverse, as seen on this example, which was a common way for emperors to express the harmony and strength of their marriage to their spouse. 
 
 
-http://numismatics.org/ocre/id/ric.4.crl.359_denarius or http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=55368adf-3fa9-4147-bed3-ce0783a94289 
+http://numismatics.org/ocre/id/ric.4.crl.359_denarius or WAM.2001.213
 
 ---
 Julia Soaemias 
@@ -106,8 +106,7 @@ Julia Mamaea
 
 Julia Mamaea was the mother of the final emperor of the Severan dynasty, Severus Alexander, and appeared on 97 issues of his coinage. The reverse types of Julia Mamaea’s coinage are most commonly images of Juno, often with the reverse legend “IVNO CONSERVATRIX”, as demonstrated in the below example, which parallels her son’s predominant iconography of “IVPITER CONSERVATOR”.
 
-http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=f6d9e92b-3c54-471c-a18c-b023fff4bd8e 
-
+WAM.2001.219
 ---
 Sallustina Orbiana 
 
@@ -144,7 +143,7 @@ Obverse Legends
 
 Coins featuring both male and female obverse portraits follow the same formulaic template for the their obverse legends consisting of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, commonly FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
 
-http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=06afe7c7-295e-4f3d-8d98-46447183f509 (Julia Domna)
+WAM.2001.261(Julia Domna)
 http://numismatics.org/ocre/id/ric.4.ss.182 (Septimius Severus) 
 
 ---
@@ -186,4 +185,3 @@ http://numismatics.org/ocre/id/ric.4.sa.293 (Severus Alexander, pietas)
 
 http://numismatics.org/ocre/id/ric.4.ss.608 (Julia Domna, Bonus Eventus)
 http://numismatics.org/ocre/id/ric.4.ss.347 (Septimius Severus, Bonus Eventus)
-
