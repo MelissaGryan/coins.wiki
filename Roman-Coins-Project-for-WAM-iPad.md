@@ -100,13 +100,30 @@ Sallustina Orbiana
 
 Sallustina Orbiana was the wife of the final emperor of the Severan Dynasty, Severus Alexander, appearing on 13 issues of his coinage. Similar to the coins of Elagabalus’ wives, the thematic iconography of Concordia (harmony) dominates the reverse types of Orbiana’s coinage, trying to spread this image of romantic connection and harmony between the emperor and his wives despite the brief nature of their marriage. 
 
-
 ---
+
 Representation of Women on Severan Imperial Coinage 
 
 Overall, despite the consistent subjugation of women throughout Roman society, women are generally portrayed very similarly to their male counterparts. The only significant difference in representation corresponding to gender appears to be within a subset of reverse types in which the reverse of the coin depicts an “established” deity that is prominent in mythology, such as Juno or Bacchus, in which the gender of the deity displayed on the reverse type appears to be dependent upon the gender of the obverse portrait. 
 
 
+Touch below to learn more about a particular aspect of similarity or difference between representation of men and women on imperial coinage of the Severan Dynasty 
+
 ---
+Denomination Values 
+
+Coins featuring female obverse portraits have a nearly identical distribution of issues minted in each denomination to those depicting men or, in other words, a coin with a female obverse portrait is about as likely to be minted into any denomination as a coin with a male obverse portrait. Therefore, the gender of the obverse portrait does not appear to influence the value of the coins it is minted on.
+
+*insert graph*
+
+---
+Obverse Types 
+
+Men and women are depicted virtually the same way on the obverse type, with both male and female issues almost universally displaying a portrait of the bust of the respective man or woman. What’s even more is that the proportion of portraits facing right and left and even the proportion of draped portraits (portraits with visible clothing or ‘drapery”) between male and female obverse portraits are very similar.
+
+---
+Obverse Legends 
+
+Coins featuring both male and female obverse portraits follow the same formulaic template of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, often FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
 
 
