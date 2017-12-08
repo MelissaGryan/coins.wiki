@@ -15,7 +15,7 @@ http://numismatics.org/ocre/id/ric.1(2).gai.55?lang=en
 http://numismatics.org/ocre/id/ric.1(2).cl.75?lang=en
 
 ---
-Flavians (69CE and 96CE)
+Flavians (69CE to 96CE)
 
 The Flavians, namely Vespasian, Titus, and Domitian, minted more coins with women than the Julio Claudians between 69CE and 96CE. However, the number of issues with women still varies from emperor to emperor. Most of the coins depicting the portraits of someone other than the emperor include living family members, such as Julia Titi, Titus' daughter. There were also many commemorative issues of important Julio-Claudian men and women. 
     Thes first of these examples show a commemorative coin of Livia personified as Justice. The other coins show Julia Titi. The first image is of the reverse of an aureus of Domitian. The other two have a reverse of Vesta, the goddess of the hearth, and the other depicts a peacock.
@@ -39,22 +39,24 @@ http://numismatics.org/ocre/id/ric.2_1(2).dom.683
 Nerva-Antonines (96CE to 192CE)
 
    The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. 
-    With this dynasty also come the prominence of the “DIVA” coins, representing a marked change from the coins of their predecessors. While there were certainly coins of deified family members or predecessors before, the number of “DIVA” coins for Sabina and Faustina the Elder are unprecedented. "DIVA" comes is the feminine form of the Latin word "divus" meaning divine. This epithet was given to deceased emperors or members of the imperial family when the Senate declared them a god. These "DIVA" issues continued many years past the deaths of Faustina the Elder through the reign of her husband. Her daughter, Faustina the younger received her own set of "DIVA" during the reign of her husband, Marcus Aurelius. 
-    This increase in the number of women on coins is likely due to dynastic concerns, or, in other words, the birth of new children, and therefore potential heirs, and the marrying of adoptive heirs. Commemorative issues allowed the emperors to display their own "pietas" (duty) by partaking in their familial duties, reaffirm cross-generational imperial ties, and project the identity of their dynasty while associating their household with a wider range of Roman virtues.
+
+---
+"DIVA" Coins
+    With the Antonine dynasty, there is a rise of female coinage that includes “DIVA” in the legend. This represents a marked change from the coins of their predecessors."DIVA" comes is the feminine form of the Latin word "divus" meaning divine. While there were certainly coins of deified family members or predecessors before, the number of “DIVA” coins for Sabina and Faustina the Elder are unprecedented. This epithet was given to deceased emperors or members of the imperial family when the Senate declared them a god. These "DIVA" issues continued many years past the deaths of Faustina the Elder through the reign of her husband. Her daughter, Faustina the younger received her own set of "DIVA" during the reign of her husband, Marcus Aurelius. 
+    This increase in the number of women on coins is likely due to dynastic concerns, or, in other words, the birth of new children, and therefore potential heirs, and the marrying of adoptive heirs. Commemorative issues allowed the emperors to publically display their own virtuousness and sense of duty by fulfilling in their familial obligations to their spouse and children. These commemorative coins also serve to reaffirm cross-generational imperial ties, project the identity of the Antonine dynasty, and associate their household with a wider range of Roman virtues or social roles that are more easily linked related to women than men.
 
 http://numismatics.org/ocre/id/ric.3.ant.402A
 Rev.Marcus Aurelius, standing left, and Faustina the Younger, standing right, clasping right hands; behinds and between them, Concordia, standing right
 
 http://numismatics.org/ocre/id/ric.3.ant.1114
-Legend: AETERNITAS S C
-Type: Faustina I, draped, seated left on low chair on car drawn left by two lions: Faustina(as Cybele) holds drum balanced on right knee.
+Rev. Faustina I, draped, seated left on low chair on car drawn left by two lions: Faustina(as Cybele) holds drum balanced on right knee.
 
 Faustina the younger
 http://numismatics.org/ocre/id/ric.3.m_aur.676
-Fecunditas, draped, standing left between two children reaching up and holding two infants in her arms
+Rev. Fecunditas, draped, standing left between two children reaching up and holding two infants in her arms
+
 http://numismatics.org/ocre/id/ric.3.m_aur.751
-revLegend: MATRI CASTRORVM
-Type: Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
+Rev. Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
 
 ---
 Severan Dynasty (193CE to 235CE)
