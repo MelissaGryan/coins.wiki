@@ -76,6 +76,29 @@ Plautilla
 While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issued by her father law, reigning emperor Septimius Severus, in addition to her husband. Her coinage mainly features images of Concordia on the reverse, as demonstrated by Worcester Art Museum coin 2001.213, which was a common way for emperors to express the harmony and strength of their marriage to their spouse. 
 
 ---
+Julia Soaemias 
+
+Julia Soaemias was the mother of Severan Emperor Elagabalus and thus was featured on 26 issues of his coinage. Soaemias was almost exclusively depicted with reverse images of Venus.
+
+---
+Julia Maesa
+
+Julia Maesa was the sister to Julia Domna and, while she never reigned as empress, also wielded great political influence, successfully placing her two grandsons, Elagabalus and Severus Alexander, in the role of emperor and essentially rescuing the Severan dynasty from usurper Macrinus. Accordingly, Maesa appears on 48 issues of Emperor Elagabalus’ coinage and 7 issues of Emperor Severus Alexander’s coinage, predominantly associated with sexual virtues depicted on the reverse such as Pudicitia (chastity) and Fecunditas (fertility).
+
+---
+Julia Paula, Aquilia Severa, Annia Faustina 
+
+Julia Paula, Aquilia Severa, and Annia Faustina were the three wives of Emperor Elagabalus who respectively appeared on 28, 18, and 3 issues of their husband’s coinage. The theme and depiction of Concordia completely dominates the iconography of the reverses of Elagabalus’ wives’ coins, possibly in an effort to evoke a sense of romantic connection and harmony between the emperor and his wives despite the brief nature of his marriages.
+
+---
+Julia Mamaea
+
+Julia Mamaea was the mother of the final emperor of the Severan dynasty, Severus Alexander, and appeared on 97 issues of his coinage. The reverse types of Julia Mamaea’s coinage are most commonly images of Juno, often with the reverse legend “IVNO CONSERVATRIX”, such as Worcester Art Museum coin 2001.219, which parallels her son’s predominant iconography of “IVPITER CONSERVATOR” 
+
+---
+Sallustina Orbiana 
+
+Sallustina Orbiana was the wife of the final emperor of the Severan Dynasty, Severus Alexander, appearing on 13 issues of his coinage. Similar to the coins of Elagabalus’ wives, the thematic iconography of Concordia (harmony) dominates the reverse types of Orbiana’s coinage, trying to spread this image of romantic connection and harmony between the emperor and his wives despite the brief nature of their marriage. 
 
 
 
