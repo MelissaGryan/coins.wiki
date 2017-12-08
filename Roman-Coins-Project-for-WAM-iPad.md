@@ -56,7 +56,6 @@ http://numismatics.org/ocre/id/ric.3.m_aur.751
 revLegend: MATRI CASTRORVM
 Type: Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
 
-
 ---
 Severan Dynasty (193CE to 235CE)
 
@@ -127,27 +126,25 @@ Touch below to learn more about a particular aspect of similarity or difference 
 ---
 Denomination Values 
 
-Coins featuring female obverse portraits have a nearly identical distribution of issues minted in each denomination to those depicting men or, in other words, a coin with a female obverse portrait is about as likely to be minted into any denomination as a coin with a male obverse portrait. Therefore, the gender of the obverse portrait does not appear to influence the value of the coins it is minted on.
+Coins featuring female obverse portraits have a nearly identical distribution of issues minted in each denomination to those depicting men (as seen in the chart below) or, in other words, a coin with a female obverse portrait is about as likely to be minted into any denomination as a coin with a male obverse portrait. Therefore, the gender of the obverse portrait does not appear to influence the value of the coins it is minted on.
 
 *insert graph*
 
 ---
 Obverse Types 
 
-Men and women are depicted virtually the same way on the obverse type, with both male and female issues almost universally displaying a portrait of the bust of the respective man or woman. What’s even more is that the proportion of portraits facing right and left and even the proportion of draped portraits (portraits with visible clothing or “drapery”) between male and female obverse portraits are very similar. For instance, these examples display portraits of Julia Mamaea and her son, Severus Alexander, who are both oriented right and draped, which was most common for this time period.
+Men and women are depicted virtually the same way on the obverse type, with both male and female issues almost universally displaying a portrait of the bust of the respective man or woman. What’s even more is that the proportion of portraits facing right and left and even the proportion of draped portraits (portraits with visible clothing or “drapery”) are very similar between male and female obverse portraits. For instance, these examples display portraits of Julia Mamaea and her son, Severus Alexander, who are both oriented right and draped, which was most common for this time period.
 
 http://numismatics.org/ocre/id/ric.4.sa.343 (Julia Mamaea)
-
 http://numismatics.org/ocre/id/ric.4.sa.3 (Severus Alexander) 
 
 
 ---
 Obverse Legends 
 
-Coins featuring both male and female obverse portraits follow the same formulaic template of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, often FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
+Coins featuring both male and female obverse portraits follow the same formulaic template consisting of the person’s name, the title of AVG or AVGVSTVS/AVGVSTA, signaling their inclusion in the imperial family, and oftentimes an adjectival epithet, commonly FELIX or PIVS. For example, the coin below on the left, a denarius of Julia Domna, features the obverse legend “IVLIA PIA FELIX AVG” while the corresponding coin on the right, a denarius of Domna’s husband Septimius Severus, shows an almost identical obverse legend of “SEVERVS PIVS AVG”. 
 
 http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=06afe7c7-295e-4f3d-8d98-46447183f509 (Julia Domna)
-
 http://numismatics.org/ocre/id/ric.4.ss.182 (Septimius Severus) 
 
 ---
@@ -159,24 +156,22 @@ One of the two most common categories for reverse types during this time period 
 This is demonstrated in the example below where the coins of Julia Mamaea and her son, Severus Alexander, are both promoting a theme of conservator or conservatrix, meaning keeper or protector, but Julia Mamaea is portrayed with the reverse type of Juno Conservatrix while her son with Jupiter Conservatori. 
 
 http://numismatics.org/ocre/id/ric.4.sa.343 / http://vps343.pairvps.com:8080/emuseum/view/objects/asitem/search@/0?t:state:flow=f6d9e92b-3c54-471c-a18c-b023fff4bd8e  (Julia Mamaea)
-
 http://numismatics.org/ocre/id/ric.4.sa.141c (Severus Alexander)
 
 
-While there are a few exceptions to the rule when looking at issues with a masculine obverse portrait, most commonly the depiction of Venus on reverse types of masculine issues, the pattern is very consistent throughout Severan coinage and therefore demonstrates one of the only significant differences in the representation of men and women on Severan imperial coinage. 
+While there are some exceptions to the rule when looking at issues with a masculine obverse portrait, most often the depiction of Venus on reverse types of masculine issues, the pattern is very consistent throughout Severan coinage and therefore demonstrates one of the only significant differences in the representation of men and women on Severan imperial coinage. 
 
 --- 
 
 Reverse Types with Deified Personifications of Virtues  
-(Slide 1) 
+
 One of the two most common categories for reverse types during this time period is images of deified personifications of virtues such as Concordia (harmony) or Hilaritas (cheerfulness). In this category, there appears to be some gender based differences in iconography with common allusions to military triumph common on male coinage, such as Victoria (Victory) seen on this denarius of Caracalla, and themes of seemingly feminine values such as Pudicitias (chastity) prominently featured on female coinage, as seen on this denarius of Caracalla’s mother, Julia Domna. 
 
 http://numismatics.org/ocre/id/ric.4.crl.47A (Caracalla)
-‘
 http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna) 
 
 
-However, there is a lot of overlap in the deified virtues depicted on masculine and feminine coins such as Aequitas (justice/equality) and Felicitas (happiness), which are both within the five most common reverse types for both Severan coins with male obverse portraits and those with female obverse portraits and are each shown in the examples below on both the coinage of Septimius Severus and his wife Julia Domna. Overall, there appear to be few deities that are solely featured on masculine or feminine issues in accordance with the gender of the obverse portrait.
+However, there is a lot of overlap in the deified virtues depicted on masculine and feminine coins such as Aequitas (justice/equality) and Felicitas (happiness), which are both within the five most common reverse types for both Severan coins with male obverse portraits and those with female obverse portraits and which are each shown in the examples below on both the coinage of Septimius Severus and his wife Julia Domna. Overall, there appear to be few deities that are solely featured on masculine or feminine issues in accordance with the gender of the obverse portrait.
 
 http://numismatics.org/ocre/id/ric.4.ss.344 (Septimius Severus, Aequitas)
 http://numismatics.org/ocre/id/ric.4.ss.607A (Julia Domna, Aequitas) 
