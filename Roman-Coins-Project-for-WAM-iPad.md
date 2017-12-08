@@ -101,4 +101,12 @@ Sallustina Orbiana
 Sallustina Orbiana was the wife of the final emperor of the Severan Dynasty, Severus Alexander, appearing on 13 issues of his coinage. Similar to the coins of Elagabalus’ wives, the thematic iconography of Concordia (harmony) dominates the reverse types of Orbiana’s coinage, trying to spread this image of romantic connection and harmony between the emperor and his wives despite the brief nature of their marriage. 
 
 
+---
+Representation of Women on Severan Imperial Coinage 
+
+Overall, despite the consistent subjugation of women throughout Roman society, women are generally portrayed very similarly to their male counterparts. The only significant difference in representation corresponding to gender appears to be within a subset of reverse types in which the reverse of the coin depicts an “established” deity that is prominent in mythology, such as Juno or Bacchus, in which the gender of the deity displayed on the reverse type appears to be dependent upon the gender of the obverse portrait. 
+
+
+---
+
 
