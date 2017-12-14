@@ -96,8 +96,6 @@ Julia Soaemias was the mother of Severan Emperor Elagabalus and thus was feature
 
 http://numismatics.org/ocre/id/ric.4.el.236
 
-(See Severan Dynasty (193CE to 235CE)) 
-
 ---
 Julia Maesa
 
