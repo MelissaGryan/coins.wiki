@@ -40,9 +40,12 @@ http://numismatics.org/ocre/id/ric.2_1(2).dom.683
 
 Nerva-Antonines (96CE to 192CE)
 
-   The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. 
+   The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. There is also a rise of coins depicting women with the legend "DIVA" in this period. 
+
+Swipe to learn more about "DIVA" coins! (see "DIVA" Coins)
 
 ---
+
 "DIVA" Coins
     With the Antonine dynasty, there is a rise of female coinage that includes “DIVA” in the legend. This represents a marked change from the coins of their predecessors."DIVA" comes is the feminine form of the Latin word "divus" meaning divine. While there were certainly coins of deified family members or predecessors before, the number of “DIVA” coins for Sabina and Faustina the Elder are unprecedented. This epithet was given to deceased emperors or members of the imperial family when the Senate declared them a god. These "DIVA" issues continued many years past the deaths of Faustina the Elder through the reign of her husband. Her daughter, Faustina the younger received her own set of "DIVA" during the reign of her husband, Marcus Aurelius. 
     This increase in the number of women on coins is likely due to dynastic concerns, or, in other words, the birth of new children, and therefore potential heirs, and the marrying of adoptive heirs. Commemorative issues allowed the emperors to publically display their own virtuousness and sense of duty by fulfilling in their familial obligations to their spouse and children. These commemorative coins also serve to reaffirm cross-generational imperial ties, project the identity of the Antonine dynasty, and associate their household with a wider range of Roman virtues or social roles that are more easily linked related to women than men.
@@ -59,6 +62,8 @@ Rev. Fecunditas, draped, standing left between two children reaching up and hold
 
 http://numismatics.org/ocre/id/ric.3.m_aur.751
 Rev. Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
+
+(see Nerva-Antonines (96CE to 192CE))
 
 ---
 Severan Dynasty (193CE to 235CE)
@@ -176,6 +181,7 @@ One of the two most common categories for reverse types during this time period 
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 2))
  
+---
 
 Reverse Types with Major Gods and Goddesses (part 2)
 
@@ -185,6 +191,8 @@ http://numismatics.org/ocre/id/ric.4.sa.343 / http://vps343.pairvps.com:8080/emu
 http://numismatics.org/ocre/id/ric.4.sa.141c (Severus Alexander)
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 3))
+
+---
 
 Reverse Types with Major Gods and Goddesses (part 3)
 
@@ -201,6 +209,8 @@ http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 2))
 
+---
+
 Reverse Types with Deified Personifications of Virtues (Part 2)
 
 However, there is a lot of overlap in the deified virtues depicted on masculine and feminine coins such as Aequitas (justice/equality) and Felicitas (happiness), which are both within the five most common reverse types for both Severan coins with male obverse portraits and those with female obverse portraits and which are each shown in the examples below on both the coinage of Septimius Severus and his wife Julia Domna. Overall, there appear to be few deities that are solely featured on masculine or feminine issues in accordance with the gender of the obverse portrait.
@@ -212,6 +222,8 @@ http://numismatics.org/ocre/id/ric.4.ss.261 (Septimius Severus, Felicitas)
 http://numismatics.org/ocre/id/ric.4.ss.551 (Julia Domna, Felicitas)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 3))
+
+---
 
 Reverse Types with Deified Personifications of Virtues (Part 3)
 
@@ -372,6 +384,8 @@ Reverse Types with Major Gods and Goddesses
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 2))
+
+---
  
 
 Reverse Types with Major Gods and Goddesses (part 2)
@@ -382,6 +396,8 @@ http://numismatics.org/ocre/id/ric.4.sa.343 / http://vps343.pairvps.com:8080/emu
 http://numismatics.org/ocre/id/ric.4.sa.141c (Severus Alexander)
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 3))
+
+---
 
 Reverse Types with Major Gods and Goddesses (part 3)
 
@@ -398,6 +414,8 @@ http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 2))
 
+---
+
 Reverse Types with Deified Personifications of Virtues (Part 2)
 
 However, there is a lot of overlap in the deified virtues depicted on masculine and feminine coins such as Aequitas (justice/equality) and Felicitas (happiness), which are both within the five most common reverse types for both Severan coins with male obverse portraits and those with female obverse portraits and which are each shown in the examples below on both the coinage of Septimius Severus and his wife Julia Domna. Overall, there appear to be few deities that are solely featured on masculine or feminine issues in accordance with the gender of the obverse portrait.
@@ -409,6 +427,8 @@ http://numismatics.org/ocre/id/ric.4.ss.261 (Septimius Severus, Felicitas)
 http://numismatics.org/ocre/id/ric.4.ss.551 (Julia Domna, Felicitas)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 3))
+
+---
 
 Reverse Types with Deified Personifications of Virtues (Part 3)
 
