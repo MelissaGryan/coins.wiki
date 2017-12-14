@@ -40,9 +40,7 @@ http://numismatics.org/ocre/id/ric.2_1(2).dom.683
 
 Nerva-Antonines (96CE to 192CE)
 
-   The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. There is also a rise of coins depicting women with the legend "DIVA" in this period. 
-
-Swipe to learn more about "DIVA" coins! (see "DIVA" Coins)
+   The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. There is also a significant rise of coins depicting women with the legend "DIVA" in this period. (Touch here to learn more about "DIVA" coins!) (see "DIVA" Coins)
 
 ---
 
@@ -155,6 +153,7 @@ Coins featuring female obverse portraits have a nearly identical distribution of
 
 https://imgur.com/a/RoH66 
 
+(see Representation of Women on Severan Imperial Coinage)
 
 ---
 Obverse Types 
@@ -164,6 +163,7 @@ Men and women are depicted virtually the same way on the obverse type, with both
 http://numismatics.org/ocre/id/ric.4.sa.343 (Julia Mamaea)
 http://numismatics.org/ocre/id/ric.4.sa.3 (Severus Alexander) 
 
+(see Representation of Women on Severan Imperial Coinage)
 
 ---
 Obverse Legends 
@@ -173,11 +173,15 @@ Coins featuring both male and female obverse portraits follow the same formulaic
 WAM.2001.261(Julia Domna)
 http://numismatics.org/ocre/id/ric.4.ss.182 (Septimius Severus) 
 
+(see Representation of Women on Severan Imperial Coinage)
+
 ---
 
 Reverse Types with Major Gods and Goddesses
 
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
+
+(see Representation of Women on Severan Imperial Coinage)
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 2))
  
@@ -206,6 +210,8 @@ One of the two most common categories for reverse types during this time period 
 
 http://numismatics.org/ocre/id/ric.4.crl.47A (Caracalla)
 http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna) 
+
+(see Representation of Women on Severan Imperial Coinage)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 2))
 
@@ -280,7 +286,7 @@ http://numismatics.org/ocre/id/ric.2_1(2).dom.683
 
 Nerva-Antonines (96CE to 192CE)
 
-   The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. 
+   The most significant and drastic change in the depiction of women on Roman Imperial coinage is with the rise of the Antonine Dynasty, especially during the reign of the Emperor Antoninus Pius. Hadrian is the first emperor with over 100 issues dedicated to a woman, namely his wife, Sabina, who is depicted on 130 issues. However, his successor, Antoninus Pius, minted the greatest number of women on coins up to this point and certainly through the Severan dynasty. His wife, Faustina the Elder, receives 431 of her own coins. There is also a significant rise of coins depicting women with the legend "DIVA" in this period. (Touch here to learn more about "DIVA" coins!) (see "DIVA" Coins)
 
 ---
 "DIVA" Coins
@@ -299,6 +305,8 @@ Rev. Fecunditas, draped, standing left between two children reaching up and hold
 
 http://numismatics.org/ocre/id/ric.3.m_aur.751
 Rev. Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
+
+(see Nerva-Antonines (96CE to 192CE))
 
 ---
 Severan Dynasty (193CE to 235CE)
@@ -378,10 +386,15 @@ Iconography of Reverse Types on Female vs. Male Severan Coinage
 
 Within the coinage of the Severan dynasty, a majority of reverse types can be placed within two general categories, those depicting major gods and goddesses that are prominent in mythology, such as Juno or Jupiter, and those depicting a deified personification of a virtue such as Concordia (harmony) or Hilaritas (cheerfulness). However, these two categories of reverse types do not just present different classifications of deities, but also different ways in which women and men are represented in relation to one another. 
 
+Touch the icons below to learn more about the two types of iconography on reverse types.
+(see Reverse Types with Major Gods and Goddesses and Reverse Types with Deified Personifications of Virtues)
+
 ---
 Reverse Types with Major Gods and Goddesses
 
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
+
+(see Iconography of Reverse Types on Female vs. Male Severan Coinage)
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 2))
 
@@ -411,6 +424,8 @@ One of the two most common categories for reverse types during this time period 
 
 http://numismatics.org/ocre/id/ric.4.crl.47A (Caracalla)
 http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna) 
+
+(see Iconography of Reverse Types on Female vs. Male Severan Coinage)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 2))
 
