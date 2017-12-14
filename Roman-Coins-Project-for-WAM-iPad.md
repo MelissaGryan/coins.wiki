@@ -293,6 +293,7 @@ Nerva-Antonines (96CE to 192CE)
 
 ---
 "DIVA" Coins
+
     With the Antonine dynasty, there is a rise of female coinage that includes “DIVA” in the legend. This represents a marked change from the coins of their predecessors."DIVA" comes is the feminine form of the Latin word "divus" meaning divine. While there were certainly coins of deified family members or predecessors before, the number of “DIVA” coins for Sabina and Faustina the Elder are unprecedented. This epithet was given to deceased emperors or members of the imperial family when the Senate declared them a god. These "DIVA" issues continued many years past the deaths of Faustina the Elder through the reign of her husband. Her daughter, Faustina the younger received her own set of "DIVA" during the reign of her husband, Marcus Aurelius. 
     This increase in the number of women on coins is likely due to dynastic concerns, or, in other words, the birth of new children, and therefore potential heirs, and the marrying of adoptive heirs. Commemorative issues allowed the emperors to publically display their own virtuousness and sense of duty by fulfilling in their familial obligations to their spouse and children. These commemorative coins also serve to reaffirm cross-generational imperial ties, project the identity of the Antonine dynasty, and associate their household with a wider range of Roman virtues or social roles that are more easily linked related to women than men.
 
@@ -389,7 +390,7 @@ Iconography of Reverse Types on Female vs. Male Severan Coinage
 
 Within the coinage of the Severan dynasty, a majority of reverse types can be placed within two general categories, those depicting major gods and goddesses that are prominent in mythology, such as Juno or Jupiter, and those depicting a deified personification of a virtue such as Concordia (harmony) or Hilaritas (cheerfulness). However, these two categories of reverse types do not just present different classifications of deities, but also different ways in which women and men are represented in relation to one another. 
 
-Touch the icons below to learn more about the two types of iconography on reverse types.
+Touch the icons below to learn more about the two types of iconography on reverse types!
 (see Reverse Types with Major Gods and Goddesses and Reverse Types with Deified Personifications of Virtues)
 
 ---
