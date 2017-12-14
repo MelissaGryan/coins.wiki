@@ -63,12 +63,12 @@ Severan Dynasty (193CE to 235CE)
 
 The minting of issues depicting women on the obverse remained inconsistent in the Severan Dynasty, again varying from emperor to emperor. For instance, the first emperor of the dynasty, Septimius Severus, minted as many as 285 issues with women while his son, Geta, minted none at all, though perhaps that was due to the brief period of his reign. The most commonly represented women on imperial coinage in the Severan dynasty are Julia Domna, Julia Maesa, and Julia Mamaea, and to a lesser degree Julia Soaemias. Nevertheless, however, Plautilla, Julia Paula, Aquilia Severa, Annia Faustina, and Sallustia Orbiana are also represented on obverse portraits on imperial coinage during this period. Most of the women depicted on coinage were the wives of the emperors, but others were also mothers, grandmothers, and even further distant relatives of the emperor. 
 
-Touch each of the coins or group of coins below to learn more about the Severan women and their unique coinage!
+Touch each of the coins or group of coins below to learn more about the Severan women and their unique coinage! (see Julia Domna, Plautilla, Julia Soaemias, Julia Maesa, Julia Paula, Aquilia Severa, Annia Faustina, Julia Mamaea, and Sallustia Orbiana)
 
 ---
 Julia Domna
 
-Julia Domna is not only the most depicted woman on Severan imperial coinage, featured on no less than 352 issues minted by 3 separate emperors during the Severan Dynasty, but she is also the second most commonly depicted woman on all of Roman imperial coinage. Both the wife of Emperor Septimius Severus and the mother of Emperors Caracalla and Geta, Domna was featured on both her husband’s and her son Caracalla’s coinage in addition to the coinage of Emperor Severus Alexander, a more distant relative. The prominence of Domna’s presence on coinage may be due to her strong political influence in the Severan dynasty that she exercised throughout her husband and son’s reigns.
+Julia Domna is not only the most depicted woman on Severan imperial coinage, featured on no less than 352 issues minted by 3 separate emperors during the Severan Dynasty, but she is also one of the most commonly depicted women on all of Roman imperial coinage. Both the wife of Emperor Septimius Severus and the mother of Emperors Caracalla and Geta, Domna was featured on both her husband’s and her son Caracalla’s coinage in addition to the coinage of Emperor Severus Alexander, a more distant relative. The prominence of Domna’s presence on coinage may be due to her strong political influence in the Severan dynasty that she exercised throughout her husband and son’s reigns.
 
 Due to the fact that she was featured on multiple emperors’ coinage, the images and iconography associated with her change according to the emperor issuing her coinage. However, she is mainly depicted with images of goddesses Juno, Vesta, and Venus.
 
