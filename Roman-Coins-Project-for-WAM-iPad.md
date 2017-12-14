@@ -147,6 +147,8 @@ Denomination Values
 Coins featuring female obverse portraits have a nearly identical distribution of issues minted in each denomination to those depicting men (as seen in the chart below) or, in other words, a coin with a female obverse portrait is about as likely to be minted into any denomination as a coin with a male obverse portrait. Therefore, the gender of the obverse portrait does not appear to influence the value of the coins it is minted on.
 
 https://imgur.com/a/RoH66 
+
+
 ---
 Obverse Types 
 
