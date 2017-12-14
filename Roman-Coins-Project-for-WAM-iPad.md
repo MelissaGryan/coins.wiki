@@ -63,8 +63,6 @@ Rev. Fecunditas, draped, standing left between two children reaching up and hold
 http://numismatics.org/ocre/id/ric.3.m_aur.751
 Rev. Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
 
-(see Nerva-Antonines (96CE to 192CE))
-
 ---
 Severan Dynasty (193CE to 235CE)
 
@@ -81,7 +79,6 @@ Due to the fact that she was featured on multiple emperors’ coinage, the image
 
 http://numismatics.org/ocre/id/ric.4.crl.390 or WAM.2001.261
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Plautilla
@@ -91,7 +88,6 @@ While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issu
 
 http://numismatics.org/ocre/id/ric.4.crl.359_denarius or WAM.2001.213
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Julia Soaemias 
@@ -109,7 +105,6 @@ Julia Maesa was the sister to Julia Domna and, while she never reigned as empres
 
 http://numismatics.org/ocre/id/ric.4.el.249 
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Julia Paula, Aquilia Severa, Annia Faustina 
@@ -118,7 +113,6 @@ Julia Paula, Aquilia Severa, and Annia Faustina were the three wives of Emperor 
 
 http://numismatics.org/ocre/id/ric.4.el.211 (Julia Paula), http://numismatics.org/ocre/id/ric.4.el.225 (Aquilia Severa), http://numismatics.org/ocre/id/ric.4.el.399 (Annia Faustina)
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Julia Mamaea
@@ -127,7 +121,6 @@ Julia Mamaea was the mother of the final emperor of the Severan dynasty, Severus
 
 WAM.2001.219
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Sallustia Orbiana 
@@ -136,7 +129,6 @@ Sallustia Orbiana was the wife of the final emperor of the Severan Dynasty, Seve
 
 http://numismatics.org/ocre/id/ric.4.sa.319 
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Representation of Women on Severan Imperial Coinage 
@@ -155,7 +147,6 @@ Coins featuring female obverse portraits have a nearly identical distribution of
 
 https://imgur.com/a/RoH66 
 
-(see Representation of Women on Severan Imperial Coinage)
 
 ---
 Obverse Types 
@@ -165,7 +156,6 @@ Men and women are depicted virtually the same way on the obverse type, with both
 http://numismatics.org/ocre/id/ric.4.sa.343 (Julia Mamaea)
 http://numismatics.org/ocre/id/ric.4.sa.3 (Severus Alexander) 
 
-(see Representation of Women on Severan Imperial Coinage)
 
 ---
 Obverse Legends 
@@ -175,7 +165,6 @@ Coins featuring both male and female obverse portraits follow the same formulaic
 WAM.2001.261(Julia Domna)
 http://numismatics.org/ocre/id/ric.4.ss.182 (Septimius Severus) 
 
-(see Representation of Women on Severan Imperial Coinage)
 
 ---
 
@@ -183,7 +172,6 @@ Reverse Types with Major Gods and Goddesses
 
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
 
-(see Representation of Women on Severan Imperial Coinage)
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 2))
  
@@ -213,7 +201,6 @@ One of the two most common categories for reverse types during this time period 
 http://numismatics.org/ocre/id/ric.4.crl.47A (Caracalla)
 http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna) 
 
-(see Representation of Women on Severan Imperial Coinage)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 2))
 
@@ -310,7 +297,6 @@ Rev. Fecunditas, draped, standing left between two children reaching up and hold
 http://numismatics.org/ocre/id/ric.3.m_aur.751
 Rev. Faustina, draped, seated left on low seat, holding globe surmounted by phoenix in extended right hand and sceptre in left hand; before, three standards
 
-(see Nerva-Antonines (96CE to 192CE))
 
 ---
 Severan Dynasty (193CE to 235CE)
@@ -328,7 +314,6 @@ Due to the fact that she was featured on multiple emperors’ coinage, the image
 
 http://numismatics.org/ocre/id/ric.4.crl.390 or WAM.2001.261
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Plautilla
@@ -338,7 +323,6 @@ While Plautilla was the wife of Caracalla, her 32 issues of coinage were co-issu
 
 http://numismatics.org/ocre/id/ric.4.crl.359_denarius or WAM.2001.213
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Julia Soaemias 
@@ -347,7 +331,6 @@ Julia Soaemias was the mother of Severan Emperor Elagabalus and thus was feature
 
 http://numismatics.org/ocre/id/ric.4.el.236
 
-(See Severan Dynasty (193CE to 235CE)) 
 
 ---
 Julia Maesa
@@ -356,7 +339,6 @@ Julia Maesa was the sister to Julia Domna and, while she never reigned as empres
 
 http://numismatics.org/ocre/id/ric.4.el.249 
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Julia Paula, Aquilia Severa, Annia Faustina 
@@ -365,7 +347,6 @@ Julia Paula, Aquilia Severa, and Annia Faustina were the three wives of Emperor 
 
 http://numismatics.org/ocre/id/ric.4.el.211 (Julia Paula), http://numismatics.org/ocre/id/ric.4.el.225 (Aquilia Severa), http://numismatics.org/ocre/id/ric.4.el.399 (Annia Faustina)
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Julia Mamaea
@@ -374,7 +355,6 @@ Julia Mamaea was the mother of the final emperor of the Severan dynasty, Severus
 
 WAM.2001.219
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Sallustia Orbiana 
@@ -383,7 +363,6 @@ Sallustia Orbiana was the wife of the final emperor of the Severan Dynasty, Seve
 
 http://numismatics.org/ocre/id/ric.4.sa.319 
 
-(See Severan Dynasty (193CE to 235CE))
 
 ---
 Iconography of Reverse Types on Female vs. Male Severan Coinage 
@@ -398,7 +377,6 @@ Reverse Types with Major Gods and Goddesses
 
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
 
-(see Iconography of Reverse Types on Female vs. Male Severan Coinage)
 
 Swipe to learn more! (see Reverse Types with Major Gods and Goddesses (part 2))
 
@@ -429,7 +407,6 @@ One of the two most common categories for reverse types during this time period 
 http://numismatics.org/ocre/id/ric.4.crl.47A (Caracalla)
 http://numismatics.org/ocre/id/ric.4.crl.385_denarius (Julia Domna) 
 
-(see Iconography of Reverse Types on Female vs. Male Severan Coinage)
 
 Swipe to learn more! (see Reverse Types with Deified Personifications of Virtues (Part 2))
 
