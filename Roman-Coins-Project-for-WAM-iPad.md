@@ -1,4 +1,5 @@
 FORMAT 1
+---
 
 The history of women on Roman Imperial coins is sporadic, varying dynasty to dynasty and even emperor to emperor. There are relatively few women on coins up until the Nerva-Antonine Dynasty, and numbers within the reigns of these emperors fluctuate dramatically.
 
