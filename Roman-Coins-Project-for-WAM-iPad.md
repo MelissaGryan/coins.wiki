@@ -226,6 +226,8 @@ http://numismatics.org/ocre/id/ric.4.ss.347 (Septimius Severus, Bonus Eventus)
 ---
 
 OPTION 2
+
+
 The history of women on Roman Imperial coins is sporadic, varying dynasty to dynasty and even emperor to emperor. There are relatively few women on coins up until the Nerva-Antonine Dynasty, and numbers within the reigns of these emperors fluctuate dramatically.
 
 (https://imgur.com/a/HMOBZ)
@@ -363,10 +365,8 @@ http://numismatics.org/ocre/id/ric.4.sa.319
 Iconography of Reverse Types on Female vs. Male Severan Coinage 
 
 Within the coinage of the Severan dynasty, a majority of reverse types can be placed within two general categories, those depicting major gods and goddesses that are prominent in mythology, such as Juno or Jupiter, and those depicting a deified personification of a virtue such as Concordia (harmony) or Hilaritas (cheerfulness). However, these two categories of reverse types do not just present different classifications of deities, but also different ways in which women and men are represented in relation to one another. 
----
 
 ---
-
 Reverse Types with Major Gods and Goddesses
 
 One of the two most common categories for reverse types during this time period is images of major gods or goddesses that are prominent in mythology, such as Jupiter or Juno. On reverses featuring such iconography, the gender of the deity depicted on the reverse is governed by the gender of the obverse portrait. In other words, only female deities will appear on coins with a female obverse portrait while mostly male deities will appear on coins with a male obverse portrait. 
