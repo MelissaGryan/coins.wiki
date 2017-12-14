@@ -4,6 +4,7 @@ Ancient Coins
 Due: 11/28/2017
 
 I. Introduction 
+
 	Despite the notoriously misogynistic culture of Ancient Rome, female members of the Roman Imperial family were featured on Roman Imperial coinage throughout imperial history and, while women’s inclusion on coins is sporadic, their presence on imperial coinage became something of a fixture, especially after the reign of Antoninus Pius in the Nerva-Antonine Dynasty. Concurrently, in addition to the rise of women depicted on coins in the Nerva Antonine dynasty, a particular category of female coins featuring the obverse legend “DIVA” also rises in prominence. However, looking ahead specifically at the Severan Dynasty, women not only commonly appear on imperial coinage, but are represented very similarly to their male counterparts in almost every respect apart from one exception, namely, a particular subset of reverse types featuring prominent deities such as Juno or Jupiter. Interestingly, on coins featuring this category of iconography, the gender of the depicted deity appears to be governed by the gender of the obverse portrait, demonstrating an uncharacteristically marked difference in representation between Severan imperial men and women. 
 
 II.  History of Women on Imperial Coinage: Julio-Claudians through the Antonines
